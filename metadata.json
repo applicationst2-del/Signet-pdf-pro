@@ -1,0 +1,6 @@
+{
+  "name": "FolioPress",
+  "description": "Professional PDF studio for viewing, editing text, annotating, signing, organizing pages, redacting, and exporting PDF documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
